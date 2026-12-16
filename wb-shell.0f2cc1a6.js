@@ -841,10 +841,11 @@
     if (ok) sotoTojiru();
   }
 
+
   function erabuP(p, email) {
     var q = { add: String(p.add || '') };
     if (p.url) q.url = String(p.url);
-    ['cust', 'kno', 'day', 'tm'].forEach(function (k) { var v = String(p[k] || '').trim(); if (v) q[k] = v; });
+    ['cust', 'kno', 'day', 'tm', 'kigen'].forEach(function (k) { var v = String(p[k] || '').trim(); if (v) q[k] = v; });
     q.to = email;
     return q;
   }
