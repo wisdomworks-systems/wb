@@ -33,7 +33,8 @@ self.addEventListener('notificationclick', function (e) {
   e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(function (list) {
     for (var i = 0; i < list.length; i++) {
       var c = list[i];
-      if (c.url.indexOf(moto) === 0 && 'focus' in c) return c.focus();
+
+      if (c.url.indexOf(moto) === 0 && c.url.indexOf(moto + 'meishi/') !== 0 && 'focus' in c) return c.focus();
     }
     return self.clients.openWindow ? self.clients.openWindow(url) : null;
   }));
