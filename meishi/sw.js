@@ -1,4 +1,4 @@
-const NA = 'wbm-79f21e8d5b', SAKI = ["./","app.98ffdd7e5b.js","app.9d4a20c1cc.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","manifest.webmanifest","supabase.59d39487c3.js"];
+const NA = 'wbm-359e5ed920', SAKI = ["./","app.8432618ceb.css","app.b44db892cb.js","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","manifest.webmanifest","supabase.59d39487c3.js"];
 self.addEventListener('install', (ev) => {
   ev.waitUntil((async () => {
     const c = await caches.open(NA);
